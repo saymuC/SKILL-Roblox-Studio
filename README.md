@@ -61,6 +61,14 @@ Reinicie o app ou abra uma nova sessao do agente se a skill nao aparecer imediat
 
 Claude.ai no navegador pode exigir upload manual de um zip pela UI. Claude Code CLI/Desktop usam `~/.claude/skills`.
 
+## Habilitar MCP no Roblox Studio
+
+Após a instalação da Skill, entre no Roblox Studio, vá em "Assistente" (Pode ser necessário habilitar essa opção nas configurações.)
+
+Quando a tela abrir, vá no canto superior direito e clique nos 3 pontinhos.
+
+Ao abrir clique em "Manage MCP Servers", habilite todas as opções disponíveis!
+
 ## Requisitos
 
 Para instalar:
