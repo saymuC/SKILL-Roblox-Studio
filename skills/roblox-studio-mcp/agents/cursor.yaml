@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Studio MCP"
+  short_description: "Use Roblox Studio MCP reliably from Cursor."
+  default_prompt: "Connect to Roblox Studio through MCP, inspect the current place, and use only the tools needed for the task."
